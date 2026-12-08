@@ -1,0 +1,9 @@
+# Large raw dataset (exceeds GitHub 100 MB limit)
+creditcard.csv
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
